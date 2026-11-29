@@ -598,7 +598,7 @@
       "+25 season: Summer 2027 (weight 1.0)",
       "+10 eligibility: eligible"
     ],
-    "missed_runs": 3,
+    "missed_runs": 4,
     "recurring": false,
     "relevance_score": 95,
     "role_category": "insurance_risk",
@@ -1517,15 +1517,15 @@
     "title": "Summer 2027 Intern-Cybersecurity and Information Security"
   },
   {
-    "apply_url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Omaha-11-178th-St-Omaha-NE/Retail-Pharmacy-Intern_R258207",
+    "apply_url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Omaha-1-5150-Center-Street-Omaha-NE/Retail-Pharmacy-Intern_R262422",
     "ats": "workday",
     "city": "Omaha",
     "company": "Hy-Vee",
     "company_id": "hy-vee",
     "country": "United States",
-    "date_posted": "2026-10-21",
+    "date_posted": "2026-11-17",
     "deadline": null,
-    "description_snippet": "Additional Considerations (if any): . - . At Hy-Vee our people are our strength. We promise “a helpful smile in every aisle” and those smiles can only come from a workforce that is fully engaged and committed to supporting our customers and each other. Job Description:. Job...",
+    "description_snippet": "Additional Considerations (if any): . Professional License/Certification Required - . At Hy-Vee our people are our strength. We promise “a helpful smile in every aisle” and those smiles can only come from a workforce that is fully engaged and committed to supporting our...",
     "eligibility": {
       "reason": "No season or graduation year stated",
       "status": "unclear"
@@ -1538,7 +1538,7 @@
     "lat": 41.264013,
     "lng": -96.056496,
     "location_label": "Omaha, NE",
-    "location_raw": "Omaha #11, 178th St, Omaha, NE",
+    "location_raw": "Omaha #1, 5150 Center Street, Omaha, NE",
     "match_reasons": [
       "-10 role: 'assurance' only in description, which may be company boilerplate",
       "+10 location: 136 miles from Ames",
@@ -3117,7 +3117,7 @@
       "+10 eligibility: eligible",
       "score capped at 35: no role category matched (raw total 40)"
     ],
-    "missed_runs": 4,
+    "missed_runs": 5,
     "recurring": false,
     "relevance_score": 35,
     "role_category": null,
@@ -3131,7 +3131,7 @@
       }
     ],
     "state": "IL",
-    "status": "possibly_closed",
+    "status": "closed",
     "tags": [],
     "title": "Summer 2027 Intern - Economic Research - Chicago"
   },
@@ -5100,7 +5100,7 @@
     "first_seen": "2026-11-02",
     "id": "7564805e05111f83",
     "is_remote": false,
-    "last_known_open": null,
+    "last_known_open": "2026-11-27",
     "lat": 41.964226,
     "lng": -91.679164,
     "location_label": "Cedar Rapids, IA",
@@ -5111,7 +5111,7 @@
       "+8 season: not stated",
       "+0 eligibility: unclear"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "recurring": false,
     "relevance_score": 8,
     "role_category": null,
@@ -5135,7 +5135,7 @@
       }
     ],
     "state": "IA",
-    "status": "open",
+    "status": "possibly_closed",
     "tags": [],
     "title": "Retail Pharmacy Intern"
   },
@@ -5596,7 +5596,7 @@
       "+8 season: not stated",
       "+0 eligibility: unclear"
     ],
-    "missed_runs": 4,
+    "missed_runs": 5,
     "recurring": false,
     "relevance_score": 68,
     "role_category": "insurance_risk",
@@ -5610,7 +5610,7 @@
       }
     ],
     "state": "IL",
-    "status": "possibly_closed",
+    "status": "closed",
     "tags": [],
     "title": "Bond and Specialty Insurance Intern: Underwriting Professional Development Program"
   },
@@ -6072,7 +6072,7 @@
       "+10 eligibility: eligible",
       "score capped at 35: no role category matched (raw total 40)"
     ],
-    "missed_runs": 4,
+    "missed_runs": 5,
     "recurring": false,
     "relevance_score": 35,
     "role_category": null,
@@ -6086,7 +6086,7 @@
       }
     ],
     "state": "MO",
-    "status": "possibly_closed",
+    "status": "closed",
     "tags": [],
     "title": "Intern - Commercial Payments (Summer 2027)"
   },
@@ -7562,7 +7562,7 @@
       "+8 season: not stated",
       "+0 eligibility: unclear"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "recurring": false,
     "relevance_score": 18,
     "role_category": null,
@@ -9275,7 +9275,7 @@
       "+25 season: Summer 2027 (weight 1.0)",
       "+0 eligibility: unclear"
     ],
-    "missed_runs": 4,
+    "missed_runs": 5,
     "recurring": false,
     "relevance_score": 30,
     "role_category": null,
@@ -9289,7 +9289,7 @@
       }
     ],
     "state": "IL",
-    "status": "possibly_closed",
+    "status": "closed",
     "tags": [],
     "title": "Strategy & Operations Internship Summer 2027 (Hybrid)"
   },
@@ -9557,7 +9557,7 @@
       "+8 season: not stated",
       "+0 eligibility: unclear"
     ],
-    "missed_runs": 3,
+    "missed_runs": 4,
     "recurring": false,
     "relevance_score": 18,
     "role_category": null,

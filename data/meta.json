@@ -490,7 +490,7 @@
       "kept": 2,
       "status": "ok",
       "warnings": [
-        "search 'intern' stopped at 500 of 595 results (config cap)"
+        "search 'intern' stopped at 500 of 590 results (config cap)"
       ]
     },
     {
@@ -818,12 +818,12 @@
       "company": "Northern Trust",
       "company_id": "northern-trust",
       "error": null,
-      "excluded": 352,
+      "excluded": 351,
       "exclusion_reasons": {
-        "not_internship": 352
+        "not_internship": 351
       },
       "fallback_link": null,
-      "fetched": 352,
+      "fetched": 351,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -861,12 +861,12 @@
       "company": "Allstate",
       "company_id": "allstate",
       "error": null,
-      "excluded": 294,
+      "excluded": 291,
       "exclusion_reasons": {
-        "not_internship": 294
+        "not_internship": 291
       },
       "fallback_link": null,
-      "fetched": 294,
+      "fetched": 291,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -988,7 +988,7 @@
       "kept": 3,
       "status": "ok",
       "warnings": [
-        "search 'intern' stopped at 500 of 1161 results (config cap)"
+        "search 'intern' stopped at 500 of 1160 results (config cap)"
       ]
     },
     {
@@ -1006,7 +1006,7 @@
       "kept": 0,
       "status": "ok",
       "warnings": [
-        "search 'intern' stopped at 500 of 2045 results (config cap)"
+        "search 'intern' stopped at 500 of 2041 results (config cap)"
       ]
     },
     {
@@ -1054,7 +1054,7 @@
       "kept": 0,
       "status": "ok",
       "warnings": [
-        "search 'intern' stopped at 500 of 1167 results (config cap)"
+        "search 'intern' stopped at 500 of 1151 results (config cap)"
       ]
     },
     {
@@ -1094,12 +1094,12 @@
       "company": "Ameriprise Financial",
       "company_id": "ameriprise-financial",
       "error": null,
-      "excluded": 64,
+      "excluded": 63,
       "exclusion_reasons": {
-        "not_internship": 64
+        "not_internship": 63
       },
       "fallback_link": null,
-      "fetched": 64,
+      "fetched": 63,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -1109,13 +1109,13 @@
       "company": "Sun Life",
       "company_id": "sun-life",
       "error": null,
-      "excluded": 127,
+      "excluded": 124,
       "exclusion_reasons": {
         "location": 6,
-        "not_internship": 121
+        "not_internship": 118
       },
       "fallback_link": null,
-      "fetched": 127,
+      "fetched": 124,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -1265,16 +1265,16 @@
       "error": null,
       "excluded": 511,
       "exclusion_reasons": {
-        "location": 43,
+        "location": 42,
         "location_unknown": 3,
-        "not_internship": 465
+        "not_internship": 466
       },
       "fallback_link": null,
       "fetched": 511,
       "kept": 0,
       "status": "ok",
       "warnings": [
-        "search 'intern' stopped at 500 of 701 results (config cap)"
+        "search 'intern' stopped at 500 of 694 results (config cap)"
       ]
     },
     {
@@ -1333,8 +1333,8 @@
         "not_internship": 71
       },
       "fallback_link": null,
-      "fetched": 87,
-      "kept": 15,
+      "fetched": 85,
+      "kept": 13,
       "status": "ok",
       "warnings": []
     },
@@ -2016,8 +2016,8 @@
   ],
   "email": {
     "ids_first_seen_on_sent_date": [],
-    "last_sent_at": "2026-11-28T12:41:45+00:00",
-    "sent_date": "2026-11-28"
+    "last_sent_at": "2026-11-29T12:44:06+00:00",
+    "sent_date": "2026-11-29"
   },
   "errors": [],
   "geocoding": {
@@ -2051,11 +2051,11 @@
     "fifththird.wd5.myworkdayjobs.com": 21,
     "guggenheim.wd1.myworkdayjobs.com": 5,
     "hcsc.wd1.myworkdayjobs.com": 31,
-    "holmesmurphy.wd1.myworkdayjobs.com": 20,
+    "holmesmurphy.wd1.myworkdayjobs.com": 19,
     "hq.wd12.myworkdayjobs.com": 6,
-    "hyvee.wd1.myworkdayjobs.com": 25,
+    "hyvee.wd1.myworkdayjobs.com": 24,
     "kemper.wd5.myworkdayjobs.com": 5,
-    "mmc.wd1.myworkdayjobs.com": 57,
+    "mmc.wd1.myworkdayjobs.com": 56,
     "morningstar.wd5.myworkdayjobs.com": 5,
     "ntrs.wd1.myworkdayjobs.com": 22,
     "pipersandler.wd501.myworkdayjobs.com": 6,
@@ -2069,15 +2069,15 @@
     "stout.wd5.myworkdayjobs.com": 5,
     "sunlife.wd3.myworkdayjobs.com": 11,
     "tiaa.wd1.myworkdayjobs.com": 13,
-    "travelers.wd5.myworkdayjobs.com": 35,
+    "travelers.wd5.myworkdayjobs.com": 33,
     "uhyus.wd12.myworkdayjobs.com": 10,
     "umb.wd1.myworkdayjobs.com": 19,
     "usbank.wd1.myworkdayjobs.com": 29,
     "vermeer.wd5.myworkdayjobs.com": 15,
     "wintrust.wd1.myworkdayjobs.com": 16
   },
-  "run_finished": "2026-11-28T12:41:45+00:00",
-  "run_started": "2026-11-28T12:17:46+00:00",
+  "run_finished": "2026-11-29T12:44:06+00:00",
+  "run_started": "2026-11-29T12:20:55+00:00",
   "source_health": {
     "ashby": {
       "ok": 1
@@ -2097,15 +2097,15 @@
     "companies_failed": 0,
     "companies_fetched_ok": 61,
     "companies_live": 61,
-    "database_open": 139,
+    "database_open": 138,
     "database_total": 246,
-    "excluded": 9793,
-    "fetched": 9933,
-    "kept": 140,
+    "excluded": 9785,
+    "fetched": 9923,
+    "kept": 138,
     "listings_after": 246,
     "listings_before": 246,
     "listings_new": 0,
-    "listings_updated": 138,
+    "listings_updated": 137,
     "location_unknown_open": 12,
     "open_at_or_above_min_score": 36,
     "remote_iowa_open": 0,
@@ -2113,8 +2113,8 @@
       "check_failed": 0,
       "closed": 4,
       "filtered": 10,
-      "missed": 11,
-      "possibly_closed": 6,
+      "missed": 8,
+      "possibly_closed": 3,
       "verified_open": 0
     }
   },
