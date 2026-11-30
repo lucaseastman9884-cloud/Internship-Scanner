@@ -354,15 +354,15 @@
       "company": "Federal Reserve System",
       "company_id": "federal-reserve-system",
       "error": null,
-      "excluded": 103,
+      "excluded": 102,
       "exclusion_reasons": {
         "excluded_keyword": 3,
         "ineligible": 2,
         "location": 21,
-        "not_internship": 77
+        "not_internship": 76
       },
       "fallback_link": null,
-      "fetched": 109,
+      "fetched": 108,
       "kept": 6,
       "status": "ok",
       "warnings": []
@@ -372,14 +372,14 @@
       "company": "CIBC",
       "company_id": "cibc",
       "error": null,
-      "excluded": 251,
+      "excluded": 223,
       "exclusion_reasons": {
         "location": 1,
-        "not_internship": 249,
+        "not_internship": 221,
         "remote": 1
       },
       "fallback_link": null,
-      "fetched": 252,
+      "fetched": 224,
       "kept": 1,
       "status": "ok",
       "warnings": []
@@ -479,31 +479,29 @@
       "company": "BMO",
       "company_id": "bmo",
       "error": null,
-      "excluded": 500,
+      "excluded": 450,
       "exclusion_reasons": {
         "ineligible": 1,
         "location": 7,
-        "not_internship": 492
+        "not_internship": 442
       },
       "fallback_link": null,
-      "fetched": 502,
+      "fetched": 452,
       "kept": 2,
       "status": "ok",
-      "warnings": [
-        "search 'intern' stopped at 500 of 590 results (config cap)"
-      ]
+      "warnings": []
     },
     {
       "ats": "workday",
       "company": "Fifth Third",
       "company_id": "fifth-third",
       "error": null,
-      "excluded": 339,
+      "excluded": 256,
       "exclusion_reasons": {
-        "not_internship": 339
+        "not_internship": 256
       },
       "fallback_link": null,
-      "fetched": 339,
+      "fetched": 256,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -741,17 +739,17 @@
       "company": "RSM US",
       "company_id": "rsm-us",
       "error": null,
-      "excluded": 529,
+      "excluded": 531,
       "exclusion_reasons": {
         "location_unknown": 5,
-        "not_internship": 524
+        "not_internship": 526
       },
       "fallback_link": null,
-      "fetched": 529,
+      "fetched": 531,
       "kept": 0,
       "status": "ok",
       "warnings": [
-        "search 'intern' stopped at 500 of 532 results (config cap)"
+        "search 'intern' stopped at 500 of 534 results (config cap)"
       ]
     },
     {
@@ -818,12 +816,12 @@
       "company": "Northern Trust",
       "company_id": "northern-trust",
       "error": null,
-      "excluded": 351,
+      "excluded": 343,
       "exclusion_reasons": {
-        "not_internship": 351
+        "not_internship": 343
       },
       "fallback_link": null,
-      "fetched": 351,
+      "fetched": 343,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -912,7 +910,7 @@
       "kept": 0,
       "status": "ok",
       "warnings": [
-        "search 'intern' stopped at 500 of 595 results (config cap)"
+        "search 'intern' stopped at 500 of 580 results (config cap)"
       ]
     },
     {
@@ -959,14 +957,14 @@
       "company": "BlackRock",
       "company_id": "blackrock",
       "error": null,
-      "excluded": 140,
+      "excluded": 118,
       "exclusion_reasons": {
         "excluded_keyword": 1,
         "location": 5,
-        "not_internship": 134
+        "not_internship": 112
       },
       "fallback_link": null,
-      "fetched": 140,
+      "fetched": 118,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -976,19 +974,20 @@
       "company": "Marsh McLennan",
       "company_id": "marsh-mclennan",
       "error": null,
-      "excluded": 561,
+      "excluded": 560,
       "exclusion_reasons": {
         "excluded_keyword": 5,
         "location": 3,
-        "location_unknown": 89,
-        "not_internship": 464
+        "location_unknown": 87,
+        "not_internship": 465
       },
       "fallback_link": null,
-      "fetched": 564,
+      "fetched": 563,
       "kept": 3,
       "status": "ok",
       "warnings": [
-        "search 'intern' stopped at 500 of 1160 results (config cap)"
+        "search 'intern' returned 1 posting(s) without a title or path",
+        "search 'intern' stopped at 500 of 1142 results (config cap)"
       ]
     },
     {
@@ -996,17 +995,18 @@
       "company": "PwC",
       "company_id": "pwc",
       "error": null,
-      "excluded": 552,
+      "excluded": 551,
       "exclusion_reasons": {
-        "location_unknown": 17,
+        "location_unknown": 16,
         "not_internship": 535
       },
       "fallback_link": null,
-      "fetched": 552,
+      "fetched": 551,
       "kept": 0,
       "status": "ok",
       "warnings": [
-        "search 'intern' stopped at 500 of 2041 results (config cap)"
+        "search 'intern' returned 1 posting(s) without a title or path",
+        "search 'intern' stopped at 500 of 2023 results (config cap)"
       ]
     },
     {
@@ -1014,13 +1014,13 @@
       "company": "Nuveen / TIAA",
       "company_id": "nuveen-tiaa",
       "error": null,
-      "excluded": 141,
+      "excluded": 113,
       "exclusion_reasons": {
         "location": 2,
-        "not_internship": 139
+        "not_internship": 111
       },
       "fallback_link": null,
-      "fetched": 141,
+      "fetched": 113,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -1045,16 +1045,16 @@
       "company": "U.S. Bank",
       "company_id": "u-s-bank",
       "error": null,
-      "excluded": 504,
+      "excluded": 501,
       "exclusion_reasons": {
-        "not_internship": 504
+        "not_internship": 501
       },
       "fallback_link": null,
-      "fetched": 504,
+      "fetched": 501,
       "kept": 0,
       "status": "ok",
       "warnings": [
-        "search 'intern' stopped at 500 of 1151 results (config cap)"
+        "search 'intern' stopped at 500 of 906 results (config cap)"
       ]
     },
     {
@@ -1071,7 +1071,7 @@
       "kept": 1,
       "status": "ok",
       "warnings": [
-        "search 'intern' stopped at 500 of 978 results (config cap)"
+        "search 'intern' stopped at 500 of 969 results (config cap)"
       ]
     },
     {
@@ -1094,12 +1094,12 @@
       "company": "Ameriprise Financial",
       "company_id": "ameriprise-financial",
       "error": null,
-      "excluded": 63,
+      "excluded": 57,
       "exclusion_reasons": {
-        "not_internship": 63
+        "not_internship": 57
       },
       "fallback_link": null,
-      "fetched": 63,
+      "fetched": 57,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -1109,13 +1109,13 @@
       "company": "Sun Life",
       "company_id": "sun-life",
       "error": null,
-      "excluded": 124,
+      "excluded": 102,
       "exclusion_reasons": {
-        "location": 6,
-        "not_internship": 118
+        "location": 4,
+        "not_internship": 98
       },
       "fallback_link": null,
-      "fetched": 124,
+      "fetched": 102,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -1125,13 +1125,13 @@
       "company": "Cboe Global Markets",
       "company_id": "cboe-global-markets",
       "error": null,
-      "excluded": 93,
+      "excluded": 92,
       "exclusion_reasons": {
         "location_unknown": 1,
-        "not_internship": 92
+        "not_internship": 91
       },
       "fallback_link": null,
-      "fetched": 105,
+      "fetched": 104,
       "kept": 12,
       "status": "ok",
       "warnings": []
@@ -1141,18 +1141,19 @@
       "company": "Citigroup",
       "company_id": "citigroup",
       "error": null,
-      "excluded": 550,
+      "excluded": 548,
       "exclusion_reasons": {
         "excluded_keyword": 3,
         "location": 11,
-        "location_unknown": 65,
+        "location_unknown": 63,
         "not_internship": 471
       },
       "fallback_link": null,
-      "fetched": 550,
+      "fetched": 548,
       "kept": 0,
       "status": "ok",
       "warnings": [
+        "search 'intern' returned 1 posting(s) without a title or path",
         "search 'intern' stopped at 500 of 2000 results (config cap)"
       ]
     },
@@ -1210,15 +1211,15 @@
       "company": "HCSC",
       "company_id": "hcsc",
       "error": null,
-      "excluded": 106,
+      "excluded": 105,
       "exclusion_reasons": {
         "excluded_keyword": 6,
         "ineligible": 20,
         "location": 2,
-        "not_internship": 78
+        "not_internship": 77
       },
       "fallback_link": null,
-      "fetched": 106,
+      "fetched": 105,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -1228,14 +1229,14 @@
       "company": "Plante Moran",
       "company_id": "plante-moran",
       "error": null,
-      "excluded": 94,
+      "excluded": 81,
       "exclusion_reasons": {
         "excluded_keyword": 1,
         "location_unknown": 10,
-        "not_internship": 83
+        "not_internship": 70
       },
       "fallback_link": null,
-      "fetched": 115,
+      "fetched": 102,
       "kept": 21,
       "status": "ok",
       "warnings": []
@@ -1245,15 +1246,15 @@
       "company": "Travelers",
       "company_id": "travelers",
       "error": null,
-      "excluded": 286,
+      "excluded": 287,
       "exclusion_reasons": {
         "excluded_keyword": 1,
-        "location": 47,
+        "location": 48,
         "location_unknown": 3,
         "not_internship": 235
       },
       "fallback_link": null,
-      "fetched": 290,
+      "fetched": 291,
       "kept": 4,
       "status": "ok",
       "warnings": []
@@ -1263,18 +1264,18 @@
       "company": "State Street",
       "company_id": "state-street",
       "error": null,
-      "excluded": 511,
+      "excluded": 510,
       "exclusion_reasons": {
-        "location": 42,
+        "location": 77,
         "location_unknown": 3,
-        "not_internship": 466
+        "not_internship": 430
       },
       "fallback_link": null,
-      "fetched": 511,
+      "fetched": 510,
       "kept": 0,
       "status": "ok",
       "warnings": [
-        "search 'intern' stopped at 500 of 694 results (config cap)"
+        "search 'intern' stopped at 500 of 602 results (config cap)"
       ]
     },
     {
@@ -1317,8 +1318,8 @@
         "not_internship": 23
       },
       "fallback_link": null,
-      "fetched": 32,
-      "kept": 9,
+      "fetched": 31,
+      "kept": 8,
       "status": "ok",
       "warnings": []
     },
@@ -1327,14 +1328,13 @@
       "company": "Hy-Vee",
       "company_id": "hy-vee",
       "error": null,
-      "excluded": 72,
+      "excluded": 63,
       "exclusion_reasons": {
-        "location": 1,
-        "not_internship": 71
+        "not_internship": 63
       },
       "fallback_link": null,
-      "fetched": 85,
-      "kept": 13,
+      "fetched": 73,
+      "kept": 10,
       "status": "ok",
       "warnings": []
     },
@@ -1343,12 +1343,12 @@
       "company": "Mariner",
       "company_id": "mariner",
       "error": null,
-      "excluded": 25,
+      "excluded": 26,
       "exclusion_reasons": {
-        "not_internship": 25
+        "not_internship": 26
       },
       "fallback_link": null,
-      "fetched": 25,
+      "fetched": 26,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -1358,14 +1358,14 @@
       "company": "DRW",
       "company_id": "drw",
       "error": null,
-      "excluded": 148,
+      "excluded": 147,
       "exclusion_reasons": {
         "ineligible": 2,
         "location_unknown": 5,
-        "not_internship": 141
+        "not_internship": 140
       },
       "fallback_link": null,
-      "fetched": 148,
+      "fetched": 147,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -1392,16 +1392,16 @@
       "company": "Optiver",
       "company_id": "optiver",
       "error": null,
-      "excluded": 146,
+      "excluded": 147,
       "exclusion_reasons": {
         "excluded_keyword": 1,
         "ineligible": 1,
         "location": 12,
         "location_unknown": 2,
-        "not_internship": 130
+        "not_internship": 131
       },
       "fallback_link": null,
-      "fetched": 146,
+      "fetched": 147,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -1411,16 +1411,16 @@
       "company": "IMC Trading",
       "company_id": "imc-trading",
       "error": null,
-      "excluded": 151,
+      "excluded": 150,
       "exclusion_reasons": {
         "excluded_keyword": 2,
         "ineligible": 5,
         "location": 8,
         "location_unknown": 2,
-        "not_internship": 134
+        "not_internship": 133
       },
       "fallback_link": null,
-      "fetched": 151,
+      "fetched": 150,
       "kept": 0,
       "status": "ok",
       "warnings": []
@@ -2016,8 +2016,8 @@
   ],
   "email": {
     "ids_first_seen_on_sent_date": [],
-    "last_sent_at": "2026-11-29T12:44:06+00:00",
-    "sent_date": "2026-11-29"
+    "last_sent_at": "2026-11-30T12:58:13+00:00",
+    "sent_date": "2026-11-30"
   },
   "errors": [],
   "geocoding": {
@@ -2032,43 +2032,43 @@
     "alliantenergy.wd1.myworkdayjobs.com": 5,
     "allstate.wd5.myworkdayjobs.com": 35,
     "americancentury.wd5.myworkdayjobs.com": 5,
-    "ameriprise.wd5.myworkdayjobs.com": 8,
+    "ameriprise.wd5.myworkdayjobs.com": 7,
     "api.ashbyhq.com": 2,
     "athene.wd5.myworkdayjobs.com": 6,
     "bakertilly.wd5.myworkdayjobs.com": 30,
-    "blackrock.wd1.myworkdayjobs.com": 11,
-    "bmo.wd3.myworkdayjobs.com": 32,
+    "blackrock.wd1.myworkdayjobs.com": 10,
+    "bmo.wd3.myworkdayjobs.com": 30,
     "boards-api.greenhouse.io": 17,
-    "capitalone.wd12.myworkdayjobs.com": 52,
+    "capitalone.wd12.myworkdayjobs.com": 53,
     "cboe.wd1.myworkdayjobs.com": 22,
     "ci.wd3.myworkdayjobs.com": 13,
-    "cibc.wd3.myworkdayjobs.com": 19,
+    "cibc.wd3.myworkdayjobs.com": 17,
     "citi.wd5.myworkdayjobs.com": 40,
     "cliftonlarsonallen.wd115.myworkdayjobs.com": 14,
     "cna.wd1.myworkdayjobs.com": 11,
-    "commercebank.wd1.myworkdayjobs.com": 12,
+    "commercebank.wd1.myworkdayjobs.com": 11,
     "emcins.wd5.myworkdayjobs.com": 9,
-    "fifththird.wd5.myworkdayjobs.com": 21,
+    "fifththird.wd5.myworkdayjobs.com": 17,
     "guggenheim.wd1.myworkdayjobs.com": 5,
     "hcsc.wd1.myworkdayjobs.com": 31,
     "holmesmurphy.wd1.myworkdayjobs.com": 19,
     "hq.wd12.myworkdayjobs.com": 6,
-    "hyvee.wd1.myworkdayjobs.com": 24,
+    "hyvee.wd1.myworkdayjobs.com": 23,
     "kemper.wd5.myworkdayjobs.com": 5,
-    "mmc.wd1.myworkdayjobs.com": 56,
+    "mmc.wd1.myworkdayjobs.com": 55,
     "morningstar.wd5.myworkdayjobs.com": 5,
     "ntrs.wd1.myworkdayjobs.com": 22,
     "pipersandler.wd501.myworkdayjobs.com": 6,
     "plantemoran.wd1.myworkdayjobs.com": 37,
     "pnc.wd5.myworkdayjobs.com": 30,
-    "pwc.wd3.myworkdayjobs.com": 32,
+    "pwc.wd3.myworkdayjobs.com": 31,
     "raymondjames.wd1.myworkdayjobs.com": 15,
-    "rb.wd5.myworkdayjobs.com": 23,
+    "rb.wd5.myworkdayjobs.com": 22,
     "rsm.wd1.myworkdayjobs.com": 44,
-    "statestreet.wd1.myworkdayjobs.com": 36,
+    "statestreet.wd1.myworkdayjobs.com": 37,
     "stout.wd5.myworkdayjobs.com": 5,
-    "sunlife.wd3.myworkdayjobs.com": 11,
-    "tiaa.wd1.myworkdayjobs.com": 13,
+    "sunlife.wd3.myworkdayjobs.com": 10,
+    "tiaa.wd1.myworkdayjobs.com": 11,
     "travelers.wd5.myworkdayjobs.com": 33,
     "uhyus.wd12.myworkdayjobs.com": 10,
     "umb.wd1.myworkdayjobs.com": 19,
@@ -2076,8 +2076,8 @@
     "vermeer.wd5.myworkdayjobs.com": 15,
     "wintrust.wd1.myworkdayjobs.com": 16
   },
-  "run_finished": "2026-11-29T12:44:06+00:00",
-  "run_started": "2026-11-29T12:20:55+00:00",
+  "run_finished": "2026-11-30T12:58:13+00:00",
+  "run_started": "2026-11-30T12:33:42+00:00",
   "source_health": {
     "ashby": {
       "ok": 1
@@ -2097,24 +2097,24 @@
     "companies_failed": 0,
     "companies_fetched_ok": 61,
     "companies_live": 61,
-    "database_open": 138,
+    "database_open": 137,
     "database_total": 246,
-    "excluded": 9785,
-    "fetched": 9923,
-    "kept": 138,
+    "excluded": 9508,
+    "fetched": 9642,
+    "kept": 134,
     "listings_after": 246,
     "listings_before": 246,
     "listings_new": 0,
-    "listings_updated": 137,
+    "listings_updated": 133,
     "location_unknown_open": 12,
     "open_at_or_above_min_score": 36,
     "remote_iowa_open": 0,
     "status_changes": {
       "check_failed": 0,
-      "closed": 4,
+      "closed": 2,
       "filtered": 10,
       "missed": 8,
-      "possibly_closed": 3,
+      "possibly_closed": 2,
       "verified_open": 0
     }
   },
@@ -2128,18 +2128,19 @@
     "Boston - High St": 2,
     "Budapest Hungary": 3,
     "Burlington Massachusetts; Quincy, Massachusetts": 3,
-    "Cairo - ETIC": 9,
+    "Cairo - ETIC": 8,
+    "Chiyoda-ku Tokyo Japan": 2,
     "Conshohocken - Washington": 3,
     "Dallas": 2,
     "Dubai United Arab Emirates": 3,
+    "Dublin Ireland": 2,
     "Golden Valley - Golden": 4,
-    "Gurugram - Good Earth": 2,
-    "Hangzhou, China": 15,
+    "Hangzhou, China": 50,
     "Hong Kong - FWD Tower": 3,
     "Hong Kong, Hong Kong": 3,
     "Hong Kong; Shanghai": 5,
     "Houston": 2,
-    "Hunghom, Kowloon, Hong Kong": 6,
+    "Hunghom, Kowloon, Hong Kong": 4,
     "Iowa": 3,
     "London": 4,
     "London United Kingdom": 8,
@@ -2149,7 +2150,6 @@
     "McMinnville - Adams": 2,
     "Milan": 2,
     "Milan - Broletto": 2,
-    "Milan - Viale Bodio": 2,
     "Mississauga Ontario Canada": 3,
     "New York - 1166": 8,
     "Paris - Euler": 2,
@@ -2167,7 +2167,7 @@
     "Taguig Philippines": 3,
     "Toronto, ON, CAN": 3,
     "Walnut Creek - 1255 Treat": 2,
-    "Warsaw Poland": 5,
+    "Warsaw Poland": 3,
     "Yakima - 16th Avenue": 2
   }
 }
