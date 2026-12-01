@@ -10,9 +10,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Software Engineer Intern - Python, Summer 2027"
     },
     "open_intern_count": 2
@@ -28,7 +28,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": null,
     "open_intern_count": 0
   },
@@ -43,9 +43,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
-    "last_intern_posting_seen": null,
-    "open_intern_count": 0
+    "last_checked": "2026-12-01T13:32:04+00:00",
+    "last_intern_posting_seen": {
+      "seen_on": "2026-12-01",
+      "title": "Allstate Foundation Intern"
+    },
+    "open_intern_count": 1
   },
   "american-century-investments": {
     "ats": "workday",
@@ -58,9 +61,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Sustainable Research Intern"
     },
     "open_intern_count": 1
@@ -76,12 +79,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Strategic Analyst Intern"
     },
-    "open_intern_count": 3
+    "open_intern_count": 2
   },
   "ameriprise-financial": {
     "ats": "workday",
@@ -94,7 +97,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
       "seen_on": "2026-11-12",
       "title": "Actuarial Intern"
@@ -142,7 +145,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": null,
     "open_intern_count": 0
   },
@@ -172,9 +175,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Annuity Product Support Intern"
     },
     "open_intern_count": 1
@@ -205,12 +208,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
       "seen_on": "2026-11-30",
       "title": "Summer 2027 State & Local Tax Intern"
     },
-    "open_intern_count": 1
+    "open_intern_count": 0
   },
   "bank-iowa": {
     "ats": "manual",
@@ -253,9 +256,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "2027 Quantitative Masters Internship Program - Technology - Analytics & Modeling - San Francisco"
     },
     "open_intern_count": 5
@@ -266,17 +269,17 @@
     "company": "BMO",
     "company_id": "bmo",
     "fetch_health": {
-      "complete": true,
+      "complete": false,
       "consecutive_failures": 0,
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Treasury & Payment Solutions Strategy Intern, Summer 2027 (10 weeks)"
     },
-    "open_intern_count": 10
+    "open_intern_count": 13
   },
   "capital-one": {
     "ats": "workday",
@@ -289,12 +292,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
-      "title": "Strategy Analyst Summer Internship"
+      "seen_on": "2026-12-01",
+      "title": "Technology Internship Program - Mexico - 2027"
     },
-    "open_intern_count": 2
+    "open_intern_count": 1
   },
   "casey-s": {
     "ats": "manual",
@@ -322,9 +325,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Software Engineer Intern (C++)"
     },
     "open_intern_count": 13
@@ -340,7 +343,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": null,
     "open_intern_count": 0
   },
@@ -355,9 +358,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "First Nations, Inuit, or Métis Students Co-op and Internship Opportunities (Summer 2027)"
     },
     "open_intern_count": 3
@@ -373,12 +376,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Wealth - Private Bank, Summer Analyst, Singapore, 2027"
     },
-    "open_intern_count": 74
+    "open_intern_count": 65
   },
   "citizens": {
     "ats": "manual",
@@ -406,9 +409,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Tax/Audit Intern - Winter 2027 - Southern MN"
     },
     "open_intern_count": 14
@@ -439,9 +442,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Technology Internship Program (Software Engineering)"
     },
     "open_intern_count": 1
@@ -457,12 +460,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Intern - Human Resources (Summer 2027)"
     },
-    "open_intern_count": 4
+    "open_intern_count": 3
   },
   "corient": {
     "ats": "workday",
@@ -475,9 +478,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Portfolio Implementation Intern (Summer 2027)"
     },
     "open_intern_count": 20
@@ -508,9 +511,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "2027 Summer Sales Internship"
     },
     "open_intern_count": 4
@@ -586,9 +589,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Software Developer Intern"
     },
     "open_intern_count": 7
@@ -634,12 +637,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Learning, Culture & Inclusion Intern"
     },
-    "open_intern_count": 6
+    "open_intern_count": 5
   },
   "enova": {
     "ats": "greenhouse",
@@ -652,9 +655,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Analytics Internship Summer 2027 (Hybrid)"
     },
     "open_intern_count": 2
@@ -700,12 +703,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Summer 2027 Graduate Internship - Consumer Affairs Examiner"
     },
-    "open_intern_count": 29
+    "open_intern_count": 28
   },
   "fifth-third": {
     "ats": "workday",
@@ -713,12 +716,12 @@
     "company": "Fifth Third",
     "company_id": "fifth-third",
     "fetch_health": {
-      "complete": true,
+      "complete": false,
       "consecutive_failures": 0,
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
       "seen_on": "2026-11-24",
       "title": "Marketing Co-op - Summer 2027"
@@ -781,9 +784,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "2027 Credit Summer Intern"
     },
     "open_intern_count": 10
@@ -799,9 +802,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Systems Support Analyst Intern"
     },
     "open_intern_count": 3
@@ -847,7 +850,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": null,
     "open_intern_count": 0
   },
@@ -907,7 +910,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": null,
     "open_intern_count": 0
   },
@@ -922,12 +925,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Early Careers - Business Analyst Intern"
     },
-    "open_intern_count": 22
+    "open_intern_count": 20
   },
   "holmes-murphy": {
     "ats": "workday",
@@ -940,12 +943,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
-      "title": "Population Health Intern - Summer 2027"
+      "seen_on": "2026-12-01",
+      "title": "Creative Risk Solutions Intern - Summer 2027"
     },
-    "open_intern_count": 20
+    "open_intern_count": 16
   },
   "houlihan-lokey": {
     "ats": "manual",
@@ -988,12 +991,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Pharmacy Intern"
     },
-    "open_intern_count": 10
+    "open_intern_count": 8
   },
   "imc-trading": {
     "ats": "greenhouse",
@@ -1006,12 +1009,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Research Analyst Intern - Summer 2027"
     },
-    "open_intern_count": 15
+    "open_intern_count": 14
   },
   "jefferies": {
     "ats": "manual",
@@ -1039,12 +1042,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Campus Python Software Engineer (Intern)"
     },
-    "open_intern_count": 24
+    "open_intern_count": 22
   },
   "kemper": {
     "ats": "workday",
@@ -1057,7 +1060,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": null,
     "open_intern_count": 0
   },
@@ -1132,9 +1135,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "2027 Summer Analyst Intern, Valuations & Opinions Group"
     },
     "open_intern_count": 7
@@ -1165,12 +1168,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-19",
-      "title": "Intern, Financial Planning- Sarasota, FL"
+      "seen_on": "2026-12-01",
+      "title": "Speciality Tax Associate, Intern"
     },
-    "open_intern_count": 0
+    "open_intern_count": 1
   },
   "marsh-mclennan": {
     "ats": "workday",
@@ -1183,12 +1186,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Oliver Wyman - Consulting Intern (m/f/d) - Germany"
     },
-    "open_intern_count": 93
+    "open_intern_count": 88
   },
   "mesirow": {
     "ats": "manual",
@@ -1261,7 +1264,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": null,
     "open_intern_count": 0
   },
@@ -1306,7 +1309,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
       "seen_on": "2026-11-10",
       "title": "Wealth Management Legal Intern"
@@ -1339,12 +1342,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "2027 Early Talent Internship: Marketing & Communications, Sports Sponsorships, Folds of Honor"
     },
-    "open_intern_count": 2
+    "open_intern_count": 3
   },
   "optiver": {
     "ats": "greenhouse",
@@ -1357,9 +1360,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Expressions of Interest - Quantitative Research Internship, Bachelor or Master (Summer 2028 - Shanghai)"
     },
     "open_intern_count": 15
@@ -1390,12 +1393,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
-      "title": "2027 Summer Internship Program – Equities Trading Technology"
+      "seen_on": "2026-12-01",
+      "title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – Chicago, IL"
     },
-    "open_intern_count": 3
+    "open_intern_count": 15
   },
   "plante-moran": {
     "ats": "workday",
@@ -1408,9 +1411,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "2027 Audit IT Consultant Intern"
     },
     "open_intern_count": 31
@@ -1426,12 +1429,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
-      "title": "Asset Management Group Undergraduate Intern"
+      "seen_on": "2026-12-01",
+      "title": "Corporate & Institutional Banking Undergraduate Intern – Treasury Management"
     },
-    "open_intern_count": 1
+    "open_intern_count": 3
   },
   "principal-financial-group": {
     "ats": "manual",
@@ -1459,12 +1462,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Technology EPM Junior Consultant - Internship - Rubano (Padova)"
     },
-    "open_intern_count": 16
+    "open_intern_count": 14
   },
   "raymond-james": {
     "ats": "workday",
@@ -1477,7 +1480,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": null,
     "open_intern_count": 0
   },
@@ -1507,9 +1510,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "State and Local Tax - Income Franchise Intern - Winter 2028"
     },
     "open_intern_count": 5
@@ -1540,7 +1543,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
       "seen_on": "2026-11-17",
       "title": "Engineering Internship - Summer 2027"
@@ -1573,12 +1576,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "UX/UI Design Intern - Full-time Internship (Jan - June 2027)"
     },
-    "open_intern_count": 80
+    "open_intern_count": 68
   },
   "stifel": {
     "ats": "manual",
@@ -1606,9 +1609,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Summer 2027 Intern - Disputes, Claims & Investigations: San Diego"
     },
     "open_intern_count": 3
@@ -1624,9 +1627,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Intern, CMI Broker Strategy & Growth"
     },
     "open_intern_count": 4
@@ -1642,7 +1645,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": null,
     "open_intern_count": 0
   },
@@ -1672,12 +1675,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Data Science Leadership Development Program (DSLDP) Intern"
     },
-    "open_intern_count": 55
+    "open_intern_count": 52
   },
   "u-s-bank": {
     "ats": "workday",
@@ -1690,7 +1693,7 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
       "seen_on": "2026-11-12",
       "title": "Insight & Reporting Analyst"
@@ -1708,12 +1711,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "2027 TRC Fall Internship"
     },
-    "open_intern_count": 5
+    "open_intern_count": 4
   },
   "umb-financial": {
     "ats": "workday",
@@ -1726,12 +1729,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
-      "title": "IT Quantum Intern"
+      "seen_on": "2026-12-01",
+      "title": "Risk Reporting and Analytics Intern"
     },
-    "open_intern_count": 14
+    "open_intern_count": 13
   },
   "vermeer": {
     "ats": "workday",
@@ -1744,10 +1747,10 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
-      "title": "Human Resources Intern"
+      "seen_on": "2026-12-01",
+      "title": "Bilingual Human Resources Intern (Spanish/English)"
     },
     "open_intern_count": 8
   },
@@ -1807,9 +1810,12 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
-    "last_intern_posting_seen": null,
-    "open_intern_count": 0
+    "last_checked": "2026-12-01T13:32:04+00:00",
+    "last_intern_posting_seen": {
+      "seen_on": "2026-12-01",
+      "title": "2028 Investment Banking Summer Analyst, Secondary Advisory"
+    },
+    "open_intern_count": 9
   },
   "wintrust-financial": {
     "ats": "workday",
@@ -1822,9 +1828,9 @@
       "last_error": null,
       "status": "ok"
     },
-    "last_checked": "2026-11-30T12:33:42+00:00",
+    "last_checked": "2026-12-01T13:32:04+00:00",
     "last_intern_posting_seen": {
-      "seen_on": "2026-11-30",
+      "seen_on": "2026-12-01",
       "title": "Wintrust 2027 Summer Internship: Human Resources"
     },
     "open_intern_count": 11

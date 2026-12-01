@@ -869,7 +869,7 @@
     "first_seen": "2026-11-02",
     "id": "14e976c2255ed8c5",
     "is_remote": false,
-    "last_known_open": null,
+    "last_known_open": "2026-11-29",
     "lat": 42.749499,
     "lng": -95.552159,
     "location_label": "Cherokee, IA",
@@ -880,7 +880,7 @@
       "+25 season: Summer 2027 (weight 1.0)",
       "+10 eligibility: eligible"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "recurring": false,
     "relevance_score": 30,
     "role_category": null,
@@ -894,7 +894,7 @@
       }
     ],
     "state": "IA",
-    "status": "open",
+    "status": "possibly_closed",
     "tags": [],
     "title": "Supply Chain Internship - Summer 2027"
   },
@@ -1403,7 +1403,7 @@
       "+10 eligibility: eligible",
       "score capped at 35: no role category matched (raw total 40)"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "recurring": false,
     "relevance_score": 35,
     "role_category": null,
@@ -1517,15 +1517,15 @@
     "title": "Summer 2027 Intern-Cybersecurity and Information Security"
   },
   {
-    "apply_url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Omaha-1-5150-Center-Street-Omaha-NE/Retail-Pharmacy-Intern_R262422",
+    "apply_url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Omaha-8-N-132nd-St-Omaha-NE/Retail-Pharmacy-Intern_R257301",
     "ats": "workday",
     "city": "Omaha",
     "company": "Hy-Vee",
     "company_id": "hy-vee",
     "country": "United States",
-    "date_posted": "2026-11-17",
+    "date_posted": "2026-10-15",
     "deadline": null,
-    "description_snippet": "Additional Considerations (if any): . Professional License/Certification Required - . At Hy-Vee our people are our strength. We promise “a helpful smile in every aisle” and those smiles can only come from a workforce that is fully engaged and committed to supporting our...",
+    "description_snippet": "Additional Considerations (if any): . - . At Hy-Vee our people are our strength. We promise “a helpful smile in every aisle” and those smiles can only come from a workforce that is fully engaged and committed to supporting our customers and each other. Job Description:. Job...",
     "eligibility": {
       "reason": "No season or graduation year stated",
       "status": "unclear"
@@ -1538,7 +1538,7 @@
     "lat": 41.264013,
     "lng": -96.056496,
     "location_label": "Omaha, NE",
-    "location_raw": "Omaha #1, 5150 Center Street, Omaha, NE",
+    "location_raw": "Omaha #8, N 132nd St, Omaha, NE",
     "match_reasons": [
       "-10 role: 'assurance' only in description, which may be company boilerplate",
       "+10 location: 136 miles from Ames",
@@ -2189,13 +2189,60 @@
     "title": "Intern - IT (Summer 2027)"
   },
   {
+    "apply_url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Chicago--IL_R-100783",
+    "ats": "workday",
+    "city": "Chicago",
+    "company": "Piper Sandler",
+    "company_id": "piper-sandler",
+    "country": "United States",
+    "date_posted": "2026-12-01",
+    "deadline": null,
+    "description_snippet": "Job Description:. At Piper Sandler, we connect capital with opportunity to build a better future. We believe diverse teams with unique backgrounds, skills and experiences yield more innovative solutions. Our mission is to recruit, develop, retain and engage a diverse,...",
+    "eligibility": {
+      "reason": "Summer 2028 fits a 2029 graduate, with no restriction found",
+      "status": "eligible"
+    },
+    "filtered_reason": null,
+    "first_seen": "2026-12-01",
+    "id": "2f3a5e268b106afa",
+    "is_remote": false,
+    "last_known_open": null,
+    "lat": 41.837045,
+    "lng": -87.684939,
+    "location_label": "Chicago, IL",
+    "location_raw": "Chicago, IL",
+    "match_reasons": [
+      "+40 role: 'investment banking' in title (investment_banking)",
+      "+20 location: Chicago metro",
+      "+25 season: Summer 2028 (weight 1.0)",
+      "+10 eligibility: eligible"
+    ],
+    "missed_runs": 0,
+    "recurring": false,
+    "relevance_score": 95,
+    "role_category": "investment_banking",
+    "season": "Summer 2028",
+    "season_year": null,
+    "sources": [
+      {
+        "source_job_id": "pipersandler:R-100783",
+        "source_name": "workday",
+        "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Chicago--IL_R-100783"
+      }
+    ],
+    "state": "IL",
+    "status": "open",
+    "tags": [],
+    "title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – Chicago, IL"
+  },
+  {
     "apply_url": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---The-Center/Human-Resources-Intern_REQ-22208",
     "ats": "workday",
     "city": "Pella",
     "company": "Vermeer",
     "company_id": "vermeer",
     "country": "United States",
-    "date_posted": "2026-11-13",
+    "date_posted": "2026-11-30",
     "deadline": null,
     "description_snippet": "Who We Are . Vermeer equips customers doing important work around the world. We are global, driven by innovation and growing. The equipment we make manages natural resources, connects people and feeds and fuels communities. We live out a caring culture, we demonstrate agility,...",
     "eligibility": {
@@ -2233,7 +2280,7 @@
     "state": "IA",
     "status": "open",
     "tags": [],
-    "title": "Human Resources Intern"
+    "title": "Bilingual Human Resources Intern (Spanish/English)"
   },
   {
     "apply_url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Networking-and-Computer-Engineering_R-0000033610",
@@ -3200,7 +3247,7 @@
     "first_seen": "2026-11-02",
     "id": "4735951e660b8d41",
     "is_remote": false,
-    "last_known_open": null,
+    "last_known_open": "2026-11-29",
     "lat": 41.549937,
     "lng": -93.781351,
     "location_label": "West Des Moines, IA",
@@ -3212,7 +3259,7 @@
       "+10 eligibility: eligible",
       "score capped at 35: no role category matched (raw total 40)"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "recurring": false,
     "relevance_score": 35,
     "role_category": null,
@@ -3226,7 +3273,7 @@
       }
     ],
     "state": "IA",
-    "status": "open",
+    "status": "possibly_closed",
     "tags": [],
     "title": "Equipment Purchasing Intern - Summer 2027"
   },
@@ -3259,7 +3306,7 @@
       "+8 season: not stated",
       "+0 eligibility: unclear"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "recurring": false,
     "relevance_score": 18,
     "role_category": null,
@@ -3276,6 +3323,53 @@
     "status": "open",
     "tags": [],
     "title": "Retail Pharmacy Intern"
+  },
+  {
+    "apply_url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280561007",
+    "ats": "greenhouse",
+    "city": "Chicago",
+    "company": "William Blair",
+    "company_id": "william-blair",
+    "country": "United States",
+    "date_posted": "2026-11-30",
+    "deadline": null,
+    "description_snippet": ". Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership. William Blair’s Private Capital Markets Group is a team of capital raising experts dedicated to advising and delivering bespoke, non-control capital...",
+    "eligibility": {
+      "reason": "Summer 2028 fits a 2029 graduate, with no restriction found",
+      "status": "eligible"
+    },
+    "filtered_reason": null,
+    "first_seen": "2026-12-01",
+    "id": "48395aa4f3b83df5",
+    "is_remote": false,
+    "last_known_open": null,
+    "lat": 41.837045,
+    "lng": -87.684939,
+    "location_label": "Chicago, IL",
+    "location_raw": "Chicago, Illinois, United States",
+    "match_reasons": [
+      "+40 role: 'investment banking' in title (investment_banking)",
+      "+20 location: Chicago metro",
+      "+25 season: Summer 2028 (weight 1.0)",
+      "+10 eligibility: eligible"
+    ],
+    "missed_runs": 0,
+    "recurring": false,
+    "relevance_score": 95,
+    "role_category": "investment_banking",
+    "season": "Summer 2028",
+    "season_year": null,
+    "sources": [
+      {
+        "source_job_id": "5280561007",
+        "source_name": "greenhouse",
+        "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280561007"
+      }
+    ],
+    "state": "IL",
+    "status": "open",
+    "tags": [],
+    "title": "2028 Investment Banking Summer Analyst, Private Capital Markets"
   },
   {
     "apply_url": "https://www.jumptrading.com/hr/job?gh_jid=7982648",
@@ -3828,7 +3922,7 @@
       "+10 eligibility: eligible",
       "score capped at 35: no role category matched (raw total 40)"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "recurring": false,
     "relevance_score": 35,
     "role_category": null,
@@ -3922,7 +4016,7 @@
       "+8 season: not stated",
       "+0 eligibility: unclear"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "recurring": false,
     "relevance_score": 13,
     "role_category": null,
@@ -5111,7 +5205,7 @@
       "+8 season: not stated",
       "+0 eligibility: unclear"
     ],
-    "missed_runs": 3,
+    "missed_runs": 4,
     "recurring": false,
     "relevance_score": 8,
     "role_category": null,
@@ -5691,7 +5785,7 @@
       "+8 season: not stated",
       "+0 eligibility: unclear"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "recurring": false,
     "relevance_score": 13,
     "role_category": null,
@@ -5756,6 +5850,53 @@
     "status": "open",
     "tags": [],
     "title": "2027 Summer Sales Internship"
+  },
+  {
+    "apply_url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Risk-Reporting-and-Analytics-Intern_R-9856",
+    "ats": "workday",
+    "city": "Kansas City",
+    "company": "UMB Financial",
+    "company_id": "umb-financial",
+    "country": "United States",
+    "date_posted": "2026-11-30",
+    "deadline": null,
+    "description_snippet": "UMB’s Risk Reporting and Analytics team brings together data and insights from across the organization to identify, measure, monitor, and communicate risk across the bank. The team collects and analyzes key risk indicators (KRIs), evaluates trends against established targets and...",
+    "eligibility": {
+      "reason": "No season or graduation year stated",
+      "status": "unclear"
+    },
+    "filtered_reason": null,
+    "first_seen": "2026-12-01",
+    "id": "83b3ccc0289c9b02",
+    "is_remote": false,
+    "last_known_open": null,
+    "lat": 39.125155,
+    "lng": -94.550313,
+    "location_label": "Kansas City, MO",
+    "location_raw": "Kansas City MO",
+    "match_reasons": [
+      "+40 role: 'risk intern' in title (insurance_risk)",
+      "+20 location: Kansas City metro",
+      "+8 season: not stated",
+      "+0 eligibility: unclear"
+    ],
+    "missed_runs": 0,
+    "recurring": false,
+    "relevance_score": 68,
+    "role_category": "insurance_risk",
+    "season": null,
+    "season_year": null,
+    "sources": [
+      {
+        "source_job_id": "umb:R-9856",
+        "source_name": "workday",
+        "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Risk-Reporting-and-Analytics-Intern_R-9856"
+      }
+    ],
+    "state": "MO",
+    "status": "open",
+    "tags": [],
+    "title": "Risk Reporting and Analytics Intern"
   },
   {
     "apply_url": "https://boards.greenhouse.io/cottinghambutlerinsuranceservicesinc/jobs/5290326008?gh_jid=5290326008",
@@ -7041,7 +7182,7 @@
       "+10 eligibility: eligible",
       "score capped at 35: no role category matched (raw total 45)"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "recurring": false,
     "relevance_score": 35,
     "role_category": null,
@@ -7562,7 +7703,7 @@
       "+8 season: not stated",
       "+0 eligibility: unclear"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "recurring": false,
     "relevance_score": 18,
     "role_category": null,
@@ -7727,6 +7868,53 @@
     "title": "Sales Intern - Summer 2027"
   },
   {
+    "apply_url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280562007",
+    "ats": "greenhouse",
+    "city": "Chicago",
+    "company": "William Blair",
+    "company_id": "william-blair",
+    "country": "United States",
+    "date_posted": "2026-11-30",
+    "deadline": null,
+    "description_snippet": ". Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership. By connecting growth-oriented companies with a global network of stable, high-quality, long-term investors, our Equity Capital Markets (ECM) group...",
+    "eligibility": {
+      "reason": "Summer 2028 fits a 2029 graduate, with no restriction found",
+      "status": "eligible"
+    },
+    "filtered_reason": null,
+    "first_seen": "2026-12-01",
+    "id": "aa8473890ee9fe72",
+    "is_remote": false,
+    "last_known_open": null,
+    "lat": 41.837045,
+    "lng": -87.684939,
+    "location_label": "Chicago, IL",
+    "location_raw": "Chicago, Illinois, United States; New York, New York",
+    "match_reasons": [
+      "+40 role: 'investment banking' in title (investment_banking)",
+      "+20 location: Chicago metro",
+      "+25 season: Summer 2028 (weight 1.0)",
+      "+10 eligibility: eligible"
+    ],
+    "missed_runs": 0,
+    "recurring": false,
+    "relevance_score": 95,
+    "role_category": "investment_banking",
+    "season": "Summer 2028",
+    "season_year": null,
+    "sources": [
+      {
+        "source_job_id": "5280562007",
+        "source_name": "greenhouse",
+        "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280562007"
+      }
+    ],
+    "state": "IL",
+    "status": "open",
+    "tags": [],
+    "title": "2028 Investment Banking Summer Analyst, Equity Capital Markets"
+  },
+  {
     "apply_url": "https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-National-Tax-Office---Emerging-Tax-and-Tax-Controversy-Intern_JR-03332-1",
     "ats": "workday",
     "city": "Schaumburg",
@@ -7885,7 +8073,7 @@
     "first_seen": "2026-11-02",
     "id": "aeb4c2d9dc65d8fa",
     "is_remote": false,
-    "last_known_open": null,
+    "last_known_open": "2026-11-29",
     "lat": 41.57259,
     "lng": -93.610243,
     "location_label": "Des Moines, IA",
@@ -7896,7 +8084,7 @@
       "+8 season: not stated",
       "+0 eligibility: unclear"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "recurring": false,
     "relevance_score": 18,
     "role_category": null,
@@ -7915,7 +8103,7 @@
       }
     ],
     "state": "IA",
-    "status": "open",
+    "status": "possibly_closed",
     "tags": [],
     "title": "Retail Pharmacy Intern"
   },
@@ -8155,6 +8343,53 @@
     "status": "open",
     "tags": [],
     "title": "Design Engineer Intern - Summer 2027"
+  },
+  {
+    "apply_url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280560007",
+    "ats": "greenhouse",
+    "city": "Chicago",
+    "company": "William Blair",
+    "company_id": "william-blair",
+    "country": "United States",
+    "date_posted": "2026-11-30",
+    "deadline": null,
+    "description_snippet": ". Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership. Our Leveraged Finance Group is a team of dedicated debt advisory bankers focused on delivering an optimal financing outcome for each client’s specific...",
+    "eligibility": {
+      "reason": "Summer 2028 fits a 2029 graduate, with no restriction found",
+      "status": "eligible"
+    },
+    "filtered_reason": null,
+    "first_seen": "2026-12-01",
+    "id": "b547ca57b6c36b05",
+    "is_remote": false,
+    "last_known_open": null,
+    "lat": 41.837045,
+    "lng": -87.684939,
+    "location_label": "Chicago, IL",
+    "location_raw": "Chicago, Illinois, United States",
+    "match_reasons": [
+      "+40 role: 'investment banking' in title (investment_banking)",
+      "+20 location: Chicago metro",
+      "+25 season: Summer 2028 (weight 1.0)",
+      "+10 eligibility: eligible"
+    ],
+    "missed_runs": 0,
+    "recurring": false,
+    "relevance_score": 95,
+    "role_category": "investment_banking",
+    "season": "Summer 2028",
+    "season_year": null,
+    "sources": [
+      {
+        "source_job_id": "5280560007",
+        "source_name": "greenhouse",
+        "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5280560007"
+      }
+    ],
+    "state": "IL",
+    "status": "open",
+    "tags": [],
+    "title": "2028 Investment Banking Summer Analyst, Leveraged Finance"
   },
   {
     "apply_url": "https://job-boards.greenhouse.io/genevatrading/jobs/5242246007",
@@ -9228,7 +9463,7 @@
       "+10 eligibility: eligible",
       "score capped at 35: no role category matched (raw total 45)"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "recurring": false,
     "relevance_score": 35,
     "role_category": null,
@@ -9604,7 +9839,7 @@
       "+8 season: not stated",
       "+0 eligibility: unclear"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "recurring": false,
     "relevance_score": 48,
     "role_category": "investments",
@@ -10004,6 +10239,53 @@
     "status": "closed",
     "tags": [],
     "title": "2027 Regulatory Compliance Consultant Intern"
+  },
+  {
+    "apply_url": "https://www.williamblair.com/Careers/job-description?gh_jid=5279427007",
+    "ats": "greenhouse",
+    "city": "Chicago",
+    "company": "William Blair",
+    "company_id": "william-blair",
+    "country": "United States",
+    "date_posted": "2026-11-30",
+    "deadline": null,
+    "description_snippet": ". Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership. Our Life Sciences investment banking team provides strategic advice to innovative, cutting-edge companies in the BioTech and MedTech sectors. The rapid...",
+    "eligibility": {
+      "reason": "Summer 2028 fits a 2029 graduate, with no restriction found",
+      "status": "eligible"
+    },
+    "filtered_reason": null,
+    "first_seen": "2026-12-01",
+    "id": "d67058ab62594b47",
+    "is_remote": false,
+    "last_known_open": null,
+    "lat": 41.837045,
+    "lng": -87.684939,
+    "location_label": "Chicago, IL",
+    "location_raw": "Chicago, Illinois, United States; New York, New York",
+    "match_reasons": [
+      "+40 role: 'investment banking' in title (investment_banking)",
+      "+20 location: Chicago metro",
+      "+25 season: Summer 2028 (weight 1.0)",
+      "+10 eligibility: eligible"
+    ],
+    "missed_runs": 0,
+    "recurring": false,
+    "relevance_score": 95,
+    "role_category": "investment_banking",
+    "season": "Summer 2028",
+    "season_year": null,
+    "sources": [
+      {
+        "source_job_id": "5279427007",
+        "source_name": "greenhouse",
+        "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5279427007"
+      }
+    ],
+    "state": "IL",
+    "status": "open",
+    "tags": [],
+    "title": "2028 Investment Banking Summer Analyst, Life Sciences"
   },
   {
     "apply_url": "https://www.jumptrading.com/hr/job?gh_jid=8002989",
@@ -10550,7 +10832,7 @@
     "first_seen": "2026-11-02",
     "id": "e1305f2bcb34e600",
     "is_remote": false,
-    "last_known_open": null,
+    "last_known_open": "2026-11-29",
     "lat": 41.404715,
     "lng": -92.917412,
     "location_label": "Pella, IA",
@@ -10561,7 +10843,7 @@
       "+25 season: Summer 2027 (weight 1.0)",
       "+10 eligibility: eligible"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "recurring": false,
     "relevance_score": 30,
     "role_category": null,
@@ -10575,9 +10857,56 @@
       }
     ],
     "state": "IA",
-    "status": "open",
+    "status": "possibly_closed",
     "tags": [],
     "title": "IT Software Engineer Internship Summer 2027"
+  },
+  {
+    "apply_url": "https://www.williamblair.com/Careers/job-description?gh_jid=5279333007",
+    "ats": "greenhouse",
+    "city": "Chicago",
+    "company": "William Blair",
+    "company_id": "william-blair",
+    "country": "United States",
+    "date_posted": "2026-11-30",
+    "deadline": null,
+    "description_snippet": ". Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership. William Blair’s investment banking group enables corporations, financial sponsors, and owner/entrepreneurs around the world to achieve their growth,...",
+    "eligibility": {
+      "reason": "Summer 2028 fits a 2029 graduate, with no restriction found",
+      "status": "eligible"
+    },
+    "filtered_reason": null,
+    "first_seen": "2026-12-01",
+    "id": "e4c8bb42f7132ca1",
+    "is_remote": false,
+    "last_known_open": null,
+    "lat": 41.837045,
+    "lng": -87.684939,
+    "location_label": "Chicago, IL",
+    "location_raw": "Atlanta, Georgia; Boston, Massachusetts; Charlotte, North Carolina; Chicago, Illinois, United States; Los Angeles, California; New York, New York; San Francisco, California",
+    "match_reasons": [
+      "+40 role: 'investment banking' in title (investment_banking)",
+      "+20 location: Chicago metro",
+      "+25 season: Summer 2028 (weight 1.0)",
+      "+10 eligibility: eligible"
+    ],
+    "missed_runs": 0,
+    "recurring": false,
+    "relevance_score": 95,
+    "role_category": "investment_banking",
+    "season": "Summer 2028",
+    "season_year": null,
+    "sources": [
+      {
+        "source_job_id": "5279333007",
+        "source_name": "greenhouse",
+        "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5279333007"
+      }
+    ],
+    "state": "IL",
+    "status": "open",
+    "tags": [],
+    "title": "2028 Investment Banking Summer Analyst"
   },
   {
     "apply_url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Business-Insights---Analytics-Leadership-Development-Program--BI-A-LDP--Geospatial-Intern_R-52305",
@@ -11270,7 +11599,7 @@
       "+25 season: Summer 2027 (weight 1.0)",
       "+10 eligibility: eligible"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "recurring": false,
     "relevance_score": 75,
     "role_category": "banking",
